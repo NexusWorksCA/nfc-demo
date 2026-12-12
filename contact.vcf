@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Morgan;Alex;;;
+FN:Alex Morgan
+ORG:Nova Digital
+TITLE:Founder & CEO
+TEL;TYPE=CELL,VOICE:+19025550142
+EMAIL;TYPE=INTERNET,WORK:alex@example.com
+URL:https://example.com
+ADR;TYPE=WORK:;;;Halifax;Nova Scotia;;Canada
+END:VCARD
